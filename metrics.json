@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T11:57:58Z",
+  "generated": "2026-11-29T12:09:45Z",
   "metrics": {
     "beldex": {
       "reason": "no keyless public explorer API found",
@@ -26,7 +26,7 @@
       "status": "unsourced"
     },
     "monero": {
-      "fetched": "2026-11-28T11:57:58Z",
+      "fetched": "2026-11-29T12:09:45Z",
       "source": {
         "name": "Coin Metrics",
         "url": "https://charts.coinmetrics.io/network-data/"
@@ -37,7 +37,7 @@
           "format": "int",
           "key": "tx_24h",
           "label": "Transactions per day",
-          "value": 33550
+          "value": 27650
         }
       ]
     },
@@ -50,7 +50,7 @@
       "status": "unsourced"
     },
     "privacy-pools": {
-      "fetched": "2026-11-28T11:57:58Z",
+      "fetched": "2026-11-29T12:09:45Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/privacy-pools"
@@ -61,12 +61,12 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "value": 9054617.0
+          "value": 9043203.0
         }
       ]
     },
     "railgun": {
-      "fetched": "2026-11-28T11:57:58Z",
+      "fetched": "2026-11-29T12:09:45Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/railgun"
@@ -77,7 +77,7 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "value": 96885962.0
+          "value": 97337950.0
         }
       ]
     },
@@ -86,7 +86,7 @@
       "status": "unsourced"
     },
     "tornado-cash": {
-      "fetched": "2026-11-28T11:57:58Z",
+      "fetched": "2026-11-29T12:09:45Z",
       "source": {
         "name": "Ethereum JSON-RPC",
         "url": "https://etherscan.io/accounts/label/tornado-cash"
@@ -98,35 +98,35 @@
           "key": "pools-total",
           "label": "All ETH pools",
           "unit": "ETH",
-          "value": 306996.1
+          "value": 308582.5
         },
         {
           "format": "coin",
           "key": "pool-0.1",
           "label": "0.1 ETH pool",
           "unit": "ETH",
-          "value": 656.1
+          "value": 655.5
         },
         {
           "format": "coin",
           "key": "pool-1",
           "label": "1 ETH pool",
           "unit": "ETH",
-          "value": 4240.0
+          "value": 4237.0
         },
         {
           "format": "coin",
           "key": "pool-10",
           "label": "10 ETH pool",
           "unit": "ETH",
-          "value": 23200.0
+          "value": 23190.0
         },
         {
           "format": "coin",
           "key": "pool-100",
           "label": "100 ETH pool",
           "unit": "ETH",
-          "value": 278900.0
+          "value": 280500.0
         }
       ]
     },
@@ -135,7 +135,7 @@
       "status": "unsourced"
     },
     "zcash-shielded": {
-      "fetched": "2026-11-28T11:57:58Z",
+      "fetched": "2026-11-29T12:09:45Z",
       "source": {
         "name": "Zcash node (zcashexplorer.app)",
         "url": "https://mainnet.zcashexplorer.app"
@@ -147,13 +147,13 @@
           "key": "shielded",
           "label": "Shielded ZEC",
           "unit": "ZEC",
-          "value": 4881040.94
+          "value": 4879010.73
         },
         {
           "format": "pct",
           "key": "shielded-share",
           "label": "Share of supply shielded",
-          "value": 28.6
+          "value": 28.59
         }
       ]
     }
