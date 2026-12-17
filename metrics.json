@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T14:34:31Z",
+  "generated": "2026-12-17T10:02:56Z",
   "metrics": {
     "beldex": {
       "reason": "no keyless public explorer API found",
@@ -26,7 +26,7 @@
       "status": "unsourced"
     },
     "monero": {
-      "fetched": "2026-12-16T14:34:31Z",
+      "fetched": "2026-12-17T10:02:56Z",
       "source": {
         "name": "Coin Metrics",
         "url": "https://charts.coinmetrics.io/network-data/"
@@ -37,8 +37,8 @@
           "format": "int",
           "key": "tx_24h",
           "label": "Transactions per day",
-          "trend30d": 11.9,
-          "value": 31947
+          "trend30d": -11.8,
+          "value": 29655
         }
       ]
     },
@@ -51,7 +51,7 @@
       "status": "unsourced"
     },
     "privacy-pools": {
-      "fetched": "2026-12-16T14:34:31Z",
+      "fetched": "2026-12-17T10:02:56Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/privacy-pools"
@@ -62,13 +62,13 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "trend30d": -8.3,
-          "value": 8418811.0
+          "trend30d": -8.1,
+          "value": 8459226.0
         }
       ]
     },
     "railgun": {
-      "fetched": "2026-12-16T14:34:31Z",
+      "fetched": "2026-12-17T10:02:56Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/railgun"
@@ -79,8 +79,8 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "trend30d": -22.3,
-          "value": 81333307.0
+          "trend30d": -21.6,
+          "value": 82931677.0
         }
       ]
     },
@@ -89,7 +89,7 @@
       "status": "unsourced"
     },
     "tornado-cash": {
-      "fetched": "2026-12-16T14:34:31Z",
+      "fetched": "2026-12-17T10:02:56Z",
       "source": {
         "name": "Ethereum JSON-RPC",
         "url": "https://etherscan.io/accounts/label/tornado-cash"
@@ -100,33 +100,33 @@
           "format": "coin",
           "key": "pools-total",
           "label": "All ETH pools",
-          "trend30d": -18.3,
+          "trend30d": -18.0,
           "unit": "ETH",
-          "value": 254469.2
+          "value": 251736.1
         },
         {
           "format": "coin",
           "key": "pool-0.1",
           "label": "0.1 ETH pool",
-          "trend30d": -2.1,
+          "trend30d": -3.4,
           "unit": "ETH",
-          "value": 638.2
+          "value": 632.1
         },
         {
           "format": "coin",
           "key": "pool-1",
           "label": "1 ETH pool",
-          "trend30d": -8.1,
+          "trend30d": -8.5,
           "unit": "ETH",
-          "value": 3901.0
+          "value": 3884.0
         },
         {
           "format": "coin",
           "key": "pool-10",
           "label": "10 ETH pool",
-          "trend30d": -23.7,
+          "trend30d": -20.5,
           "unit": "ETH",
-          "value": 18530.0
+          "value": 18420.0
         },
         {
           "format": "coin",
@@ -134,7 +134,7 @@
           "label": "100 ETH pool",
           "trend30d": -18.0,
           "unit": "ETH",
-          "value": 231400.0
+          "value": 228800.0
         }
       ]
     },
@@ -143,30 +143,29 @@
       "status": "unsourced"
     },
     "zcash-shielded": {
-      "error": "RuntimeError: pool 'fdldf' is not monitored",
-      "lastGood": {
-        "fetched": "2026-12-14T19:36:45Z",
-        "source": {
-          "name": "Zcash node (zcashexplorer.app)",
-          "url": "https://mainnet.zcashexplorer.app"
-        },
-        "values": [
-          {
-            "format": "coin",
-            "key": "shielded",
-            "label": "Shielded ZEC",
-            "unit": "ZEC",
-            "value": 4929255.59
-          },
-          {
-            "format": "pct",
-            "key": "shielded-share",
-            "label": "Share of supply shielded",
-            "value": 28.83
-          }
-        ]
+      "fetched": "2026-12-17T10:02:56Z",
+      "source": {
+        "name": "Zcash node (zcashexplorer.app)",
+        "url": "https://mainnet.zcashexplorer.app"
       },
-      "status": "error"
+      "status": "ok",
+      "values": [
+        {
+          "format": "coin",
+          "key": "shielded",
+          "label": "Shielded ZEC",
+          "trend30d": -0.3,
+          "unit": "ZEC",
+          "value": 4914759.22
+        },
+        {
+          "format": "pct",
+          "key": "shielded-share",
+          "label": "Share of supply shielded",
+          "trend30d": -0.7,
+          "value": 28.74
+        }
+      ]
     }
   },
   "schema": 1
