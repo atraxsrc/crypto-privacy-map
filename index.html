@@ -16,7 +16,7 @@
   <meta property="og:image:alt" content="Default vs Opt-In Privacy: Ghost in the Ledger - Monero XMR is King. Crypto privacy protocols graded 0-10, with a neon padlock and the High, Medium and Low grade legend." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://atraxsrc.github.io/crypto-privacy-map/og-image.png" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d0b1e'/%3E%3Crect x='9' y='14' width='14' height='11' rx='2' fill='%2322e3ff'/%3E%3Cpath d='M11.5 14v-3a4.5 4.5 0 0 1 9 0v3' fill='none' stroke='%2322e3ff' stroke-width='2.5'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d0b1e'/%3E%3Cpath d='M10 14v-3.5a6 6 0 0 1 12 0V14' fill='none' stroke='%2322e3ff' stroke-width='2.5'/%3E%3Crect x='5' y='13' width='22' height='16' rx='3' fill='%2322e3ff'/%3E%3Cpath d='M11.5 26.5V20a4.5 4.5 0 0 1 9 0v6.5l-2.25-2-2.25 2-2.25-2z' fill='%230d0b1e'/%3E%3C/svg%3E" />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     /* ── NEON CITY PALETTE ──
@@ -51,12 +51,12 @@
     body {
       /* Viewport-anchored and layered like a city at night: electric blue
          sky-glow above, magenta street-glow below, a violet haze between, then
-         a vignette so the cards read as the only lit surfaces. */
+         a light vignette. Keep it light: a heavy one swallows the glow. */
       background:
-        radial-gradient(ellipse 80% 58% at 50% 42%, transparent 30%, rgba(0,0,0,.66) 100%),
-        radial-gradient(ellipse 120% 80% at 50% -12%, rgb(var(--link-rgb) / .24), transparent 62%),
-        radial-gradient(ellipse 70% 50% at 85% 55%, rgb(var(--violet-rgb) / .10), transparent 70%),
-        radial-gradient(ellipse 110% 70% at 50% 112%, rgb(var(--accent-rgb) / .18), transparent 60%),
+        radial-gradient(ellipse 80% 58% at 50% 42%, transparent 40%, rgba(0,0,0,.28) 100%),
+        radial-gradient(ellipse 120% 80% at 50% -12%, rgb(var(--link-rgb) / .34), transparent 62%),
+        radial-gradient(ellipse 70% 50% at 85% 55%, rgb(var(--violet-rgb) / .16), transparent 70%),
+        radial-gradient(ellipse 110% 70% at 50% 112%, rgb(var(--accent-rgb) / .28), transparent 60%),
         var(--bg-dark);
       background-attachment: fixed;
       color: var(--fg);
@@ -94,6 +94,7 @@
 
     /* ── HEADER ── */
     header {
+      position: relative;
       border-bottom: 1px solid var(--border);
       padding-bottom: 28px; margin-bottom: 36px;
     }
@@ -120,6 +121,15 @@
     header .sub a { color: var(--accent); text-decoration: none; }
     header .sub a:hover { text-decoration: underline; }
 
+    /* Ghost padlock, same drawing as logo.svg. Small beside the prompt; full
+       size only once the title leaves room for it. */
+    .mark { position: absolute; top: -10px; right: 0; height: 40px; width: auto; overflow: visible; filter: drop-shadow(0 0 5px rgb(var(--high-rgb) / .55)); }
+    .mark .ghost { animation: drift 5s ease-in-out infinite; }
+    @keyframes drift { 50% { transform: translateY(-6px); } }
+    @media (min-width: 1240px) {
+      .mark { top: -8px; right: 14px; height: 150px; filter: drop-shadow(0 0 14px rgb(var(--high-rgb) / .6)); }
+    }
+
     /* ── LEGEND ── */
     .legend {
       display: flex; align-items: center; gap: 22px; flex-wrap: wrap;
@@ -133,7 +143,7 @@
 
     /* ── OVERVIEW ──
        Position carries the score and text carries the grade. The band tints
-       only echo the labels, so nothing here relies on hue alone. */
+       and dot colours only echo them, so nothing here relies on hue alone. */
     .overview {
       margin-bottom: 32px; padding: 16px 18px 12px; overflow-x: clip;
       background: var(--bg-hi); border: 1px solid var(--border); border-radius: 5px;
@@ -162,8 +172,12 @@
     .ov-dot {
       position: absolute; top: 50%; width: 11px; height: 11px; border-radius: 50%;
       transform: translate(-50%, -50%);
-      background: var(--fg-bright); box-shadow: 0 0 0 2px var(--bg-hi);
+      background: var(--dot); box-shadow: 0 0 0 2px var(--bg-hi), 0 0 var(--dot-glow) 2px var(--dot);
     }
+    /* Same idea as the cards: more privacy, more light. */
+    .ov-row.ov-high { --dot: var(--high); --dot-glow: 16px; }
+    .ov-row.ov-mid  { --dot: var(--mid);  --dot-glow: 8px; }
+    .ov-row.ov-low  { --dot: var(--low);  --dot-glow: 3px; }
     .ov-tip {
       position: absolute; bottom: calc(50% + 10px); transform: translateX(-50%);
       background: var(--bg-dark); border: 1px solid var(--border); border-radius: 3px;
@@ -429,8 +443,19 @@
       .divider { display: none; }
       .bottom  { grid-template-columns: 1fr; }
       .factors { grid-template-columns: 1fr; }
-      .ov { --ov-name: 112px; }
+      .ov { --ov-name: 140px; }
+      .legend { width: auto; gap: 6px 18px; }
+      .legend-lbl { flex-basis: 100%; }
+      .controls input[type="search"] { flex-basis: 100%; }
       .overview { padding: 14px 12px 10px; }
+    }
+
+    @media (max-width: 480px) {
+      .ov { --ov-name: 127px; }
+      .ov-name { font-size: 11px; }
+      .ov-band { letter-spacing: 0; }
+      .legend { gap: 6px 12px; padding: 9px 12px; }
+      .legend-item { gap: 5px; }
     }
 
     /* ── FOCUS ──
@@ -462,6 +487,14 @@
 <div class="wrapper">
 
   <header>
+    <svg class="mark" viewBox="-94 -126 188 250" aria-hidden="true" focusable="false">
+      <path d="M-50 -24v-42a50 50 0 0 1 100 0v42" fill="none" stroke="var(--high)" stroke-width="16"/>
+      <rect x="-86" y="-26" width="172" height="142" rx="18" fill="var(--bg-hi)" stroke="var(--high)" stroke-width="8"/>
+      <g class="ghost">
+        <path d="M-32 82V38a32 32 0 0 1 64 0v44l-10.7-10-10.6 10L0 72l-10.7 10-10.6-10z" fill="var(--accent)"/>
+        <circle cx="-11" cy="38" r="5.5" fill="var(--bg-hi)"/><circle cx="11" cy="38" r="5.5" fill="var(--bg-hi)"/>
+      </g>
+    </svg>
     <div class="eyebrow">
       <span class="prompt">~/privacy-research $</span>
       <span class="handle">// @atraxsrc</span>
@@ -1098,7 +1131,7 @@
       html += `<div class="ov-group">${esc(title)}<span class="avg">avg ${avg.toFixed(1)}</span></div>`;
       html += items.map((p) => {
         const g = gradeOf(p.score);
-        return `<a class="ov-row" href="#p-${esc(p.id)}" aria-label="${esc(p.name)}: ${p.score} of 10, ${g.label}">` +
+        return `<a class="ov-row ${g.cls.replace("grade-", "ov-")}" href="#p-${esc(p.id)}" aria-label="${esc(p.name)}: ${p.score} of 10, ${g.label}">` +
           `<span class="ov-name">${esc(p.name)}</span>` +
           `<span class="ov-scale"><span class="ov-dot" style="left:${p.score * 10}%"></span>` +
           `<span class="ov-tip${p.score >= 8 ? " end" : ""}" style="${p.score >= 8 ? `right:${100 - p.score * 10}%` : `left:${p.score * 10}%`}">` +

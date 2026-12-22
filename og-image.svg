@@ -1,23 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <!-- Source for og-image.png (social link preview, 1200x630).
        Re-render after editing:  rsvg-convert -w 1200 -h 630 og-image.svg -o og-image.png
+       Needs JetBrains Mono installed, or it falls back to another monospace.
        Deliberately carries no scores or counts, so it never goes stale. -->
   <defs>
     <radialGradient id="sky" cx="50%" cy="-15%" r="85%">
-      <stop offset="0" stop-color="#6b98ff" stop-opacity=".34"/>
+      <stop offset="0" stop-color="#6b98ff" stop-opacity=".36"/>
       <stop offset="1" stop-color="#6b98ff" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="street" cx="50%" cy="118%" r="75%">
-      <stop offset="0" stop-color="#ff4fd8" stop-opacity=".30"/>
+      <stop offset="0" stop-color="#ff4fd8" stop-opacity=".32"/>
       <stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="haze" cx="84%" cy="48%" r="38%">
-      <stop offset="0" stop-color="#b77dff" stop-opacity=".22"/>
+      <stop offset="0" stop-color="#b77dff" stop-opacity=".28"/>
       <stop offset="1" stop-color="#b77dff" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
       <stop offset=".45" stop-color="#000" stop-opacity="0"/>
-      <stop offset="1" stop-color="#000" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".22"/>
     </radialGradient>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="14" cy="14" r="1.2" fill="#6b98ff" fill-opacity=".16"/>
@@ -50,7 +51,7 @@
   <rect width="1200" height="630" fill="url(#vignette)"/>
   <rect width="1200" height="5" fill="url(#rail)" filter="url(#glowSoft)"/>
 
-  <g font-family="Fira Mono, DejaVu Sans Mono, monospace">
+  <g font-family="JetBrains Mono, Fira Mono, DejaVu Sans Mono, monospace">
     <!-- eyebrow -->
     <text x="72" y="118" font-size="24" font-weight="700" fill="#22e3ff">~/privacy-research $</text>
     <rect x="374" y="98" width="13" height="24" fill="#6b98ff"/>
@@ -88,7 +89,9 @@
     <circle r="120" fill="#22e3ff" fill-opacity=".16" filter="url(#bloom)"/>
     <path d="M-52 -18 v-46 a52 52 0 0 1 104 0 v46" fill="none" stroke="#22e3ff" stroke-width="18" stroke-linecap="round" filter="url(#glow)"/>
     <rect x="-82" y="-22" width="164" height="132" rx="18" fill="#1e1740" stroke="#22e3ff" stroke-width="7" filter="url(#glow)"/>
-    <circle cx="0" cy="30" r="15" fill="#ff4fd8" filter="url(#glowSoft)"/>
-    <rect x="-6" y="34" width="12" height="40" rx="5" fill="#ff4fd8" filter="url(#glowSoft)"/>
+    <!-- the keyhole is the ghost in the ledger -->
+    <path d="M-32 84V40a32 32 0 0 1 64 0v44l-10.7-10-10.6 10L0 74l-10.7 10-10.6-10z" fill="#ff4fd8" filter="url(#glowSoft)"/>
+    <circle cx="-11" cy="40" r="5.5" fill="#1e1740"/>
+    <circle cx="11" cy="40" r="5.5" fill="#1e1740"/>
   </g>
 </svg>

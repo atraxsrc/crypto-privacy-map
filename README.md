@@ -1,19 +1,27 @@
-# crypto-privacy-map
+<div align="center">
 
-[![Default vs Opt-In Privacy: Ghost in the Ledger - Monero XMR is King](og-image.png)](https://atraxsrc.github.io/crypto-privacy-map/)
+<a href="https://atraxsrc.github.io/crypto-privacy-map/"><img src="logo.svg" width="100%" alt="Default vs Opt-In Privacy: Ghost in the Ledger - Monero XMR is King"></a>
+
+# crypto-privacy-map
 
 **Default vs opt-in privacy: ghost in the ledger - Monero XMR is king.**
 
-A single-page, visual map that grades crypto privacy protocols by how much privacy
-they actually deliver - not by marketing. The core thesis: **privacy that is on by
-default beats privacy you have to opt into**, because if people *can* skip privacy,
-most of them will, and a small anonymity set protects no one.
-
-🔗 **Live:** https://atraxsrc.github.io/crypto-privacy-map/
+[**Open the live map**](https://atraxsrc.github.io/crypto-privacy-map/) &nbsp;·&nbsp;
+[Protocols](#protocols-covered) &nbsp;·&nbsp;
+[Scoring](#how-scores-work) &nbsp;·&nbsp;
+[Update the data](#updating-the-data) &nbsp;·&nbsp;
+[Metrics pipeline](#the-metrics-pipeline)
 
 [![metrics](https://github.com/atraxsrc/crypto-privacy-map/actions/workflows/metrics.yml/badge.svg)](https://github.com/atraxsrc/crypto-privacy-map/actions/workflows/metrics.yml)
 
----
+</div>
+
+A single-page, visual map that grades crypto privacy protocols by how much privacy
+they actually deliver - not by marketing.
+
+> [!IMPORTANT]
+> **Privacy that is on by default beats privacy you have to opt into.** If people
+> *can* skip privacy, most of them will, and a small anonymity set protects no one.
 
 ## What it shows
 
@@ -75,8 +83,13 @@ every card shows exactly where its points come from:
    its own so default-private coins don't score it for free.
 5. **Maturity & standing** (`MATURE`) - battle-testing, audits, and legal/operational health.
 
-Grade bands: **8-10 High** · **6-7 Medium** · **0-5 Low**. The full breakdown lives in
-the *How the scores work* section on the page.
+| Grade | Score | Meaning |
+| --- | --- | --- |
+| **High** | `8-10` | Strong crypto and a large, real anonymity set. |
+| **Medium** | `6-7` | Sound approach held back by scale, adoption, or UX. |
+| **Low** | `0-5` | Weak guarantees, tiny pools, or legal/operational risk. |
+
+The full breakdown lives in the *How the scores work* section on the page.
 
 ## Staying current
 
@@ -128,11 +141,15 @@ then classify that id in `scripts/sources/__init__.py` as either a source in
 `REGISTRY` or an entry in `UNSOURCED` with a reason. `test_registry_coverage`
 fails until you do, which is deliberate.
 
-## Social preview
+## Logo and social preview
+
+`logo.svg` is the animated banner at the top of this README. It uses the page's
+palette, and its lettering is outlined because GitHub loads no web fonts inside an
+SVG. The animation stops for readers who prefer reduced motion.
 
 `og-image.png` (1200x630) is the link preview shown by X, Discord, Telegram,
 Slack and others. It carries no scores or counts, so it never goes stale. Its
-source is `og-image.svg`; after editing, re-render with:
+source is `og-image.svg`; after editing, re-render with JetBrains Mono installed:
 
 ```bash
 rsvg-convert -w 1200 -h 630 og-image.svg -o og-image.png
@@ -144,5 +161,6 @@ Plain HTML/CSS/JS, no framework. JetBrains Mono + a "neon city" palette (cyan / 
 
 ## Disclaimer
 
-Educational research only. Not financial or legal advice. Privacy laws and the legal
-status of these tools vary by jurisdiction and change over time - do your own research.
+> [!WARNING]
+> Educational research only. Not financial or legal advice. Privacy laws and the legal
+> status of these tools vary by jurisdiction and change over time - do your own research.
