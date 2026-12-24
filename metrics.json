@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:24:06Z",
+  "generated": "2026-12-24T10:38:45Z",
   "metrics": {
     "beldex": {
       "reason": "no keyless public explorer API found",
@@ -26,7 +26,7 @@
       "status": "unsourced"
     },
     "monero": {
-      "fetched": "2026-12-23T10:24:06Z",
+      "fetched": "2026-12-24T10:38:45Z",
       "source": {
         "name": "Coin Metrics",
         "url": "https://charts.coinmetrics.io/network-data/"
@@ -37,8 +37,8 @@
           "format": "int",
           "key": "tx_24h",
           "label": "Transactions per day",
-          "trend30d": 11.7,
-          "value": 30917
+          "trend30d": -14.5,
+          "value": 29155
         }
       ]
     },
@@ -51,7 +51,7 @@
       "status": "unsourced"
     },
     "privacy-pools": {
-      "fetched": "2026-12-23T10:24:06Z",
+      "fetched": "2026-12-24T10:38:45Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/privacy-pools"
@@ -62,13 +62,13 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "trend30d": -5.3,
-          "value": 8579415.0
+          "trend30d": -3.1,
+          "value": 8738464.0
         }
       ]
     },
     "railgun": {
-      "fetched": "2026-12-23T10:24:06Z",
+      "fetched": "2026-12-24T10:38:45Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/railgun"
@@ -79,8 +79,8 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "trend30d": -16.7,
-          "value": 85169145.0
+          "trend30d": -14.9,
+          "value": 85405720.0
         }
       ]
     },
@@ -89,7 +89,7 @@
       "status": "unsourced"
     },
     "tornado-cash": {
-      "fetched": "2026-12-23T10:24:06Z",
+      "fetched": "2026-12-24T10:38:45Z",
       "source": {
         "name": "Ethereum JSON-RPC",
         "url": "https://etherscan.io/accounts/label/tornado-cash"
@@ -100,41 +100,41 @@
           "format": "coin",
           "key": "pools-total",
           "label": "All ETH pools",
-          "trend30d": -32.5,
+          "trend30d": -35.0,
           "unit": "ETH",
-          "value": 207430.7
+          "value": 199070.0
         },
         {
           "format": "coin",
           "key": "pool-0.1",
           "label": "0.1 ETH pool",
-          "trend30d": -2.0,
+          "trend30d": -1.7,
           "unit": "ETH",
-          "value": 646.7
+          "value": 651.0
         },
         {
           "format": "coin",
           "key": "pool-1",
           "label": "1 ETH pool",
-          "trend30d": -5.4,
+          "trend30d": -6.5,
           "unit": "ETH",
-          "value": 3994.0
+          "value": 3969.0
         },
         {
           "format": "coin",
           "key": "pool-10",
           "label": "10 ETH pool",
-          "trend30d": -24.3,
+          "trend30d": -24.2,
           "unit": "ETH",
-          "value": 17790.0
+          "value": 17850.0
         },
         {
           "format": "coin",
           "key": "pool-100",
           "label": "100 ETH pool",
-          "trend30d": -33.7,
+          "trend30d": -36.4,
           "unit": "ETH",
-          "value": 185000.0
+          "value": 176600.0
         }
       ]
     },
@@ -143,7 +143,7 @@
       "status": "unsourced"
     },
     "zcash-shielded": {
-      "fetched": "2026-12-23T10:24:06Z",
+      "fetched": "2026-12-24T10:38:45Z",
       "source": {
         "name": "Zcash node (zcashexplorer.app)",
         "url": "https://mainnet.zcashexplorer.app"
@@ -154,16 +154,16 @@
           "format": "coin",
           "key": "shielded",
           "label": "Shielded ZEC",
-          "trend30d": -0.7,
+          "trend30d": -0.6,
           "unit": "ZEC",
-          "value": 4905791.02
+          "value": 4908381.79
         },
         {
           "format": "pct",
           "key": "shielded-share",
           "label": "Share of supply shielded",
-          "trend30d": -1.0,
-          "value": 28.67
+          "trend30d": -0.9,
+          "value": 28.68
         }
       ]
     }
