@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:46:58Z",
+  "generated": "2026-12-26T10:16:55Z",
   "metrics": {
     "beldex": {
       "reason": "no keyless public explorer API found",
@@ -26,7 +26,7 @@
       "status": "unsourced"
     },
     "monero": {
-      "fetched": "2026-12-25T10:46:58Z",
+      "fetched": "2026-12-26T10:16:55Z",
       "source": {
         "name": "Coin Metrics",
         "url": "https://charts.coinmetrics.io/network-data/"
@@ -37,8 +37,8 @@
           "format": "int",
           "key": "tx_24h",
           "label": "Transactions per day",
-          "trend30d": -19.8,
-          "value": 26531
+          "trend30d": -28.6,
+          "value": 23821
         }
       ]
     },
@@ -51,7 +51,7 @@
       "status": "unsourced"
     },
     "privacy-pools": {
-      "fetched": "2026-12-25T10:46:58Z",
+      "fetched": "2026-12-26T10:16:55Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/privacy-pools"
@@ -62,13 +62,13 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "trend30d": -2.3,
-          "value": 8798438.0
+          "trend30d": -3.2,
+          "value": 8750809.0
         }
       ]
     },
     "railgun": {
-      "fetched": "2026-12-25T10:46:58Z",
+      "fetched": "2026-12-26T10:16:55Z",
       "source": {
         "name": "DefiLlama",
         "url": "https://defillama.com/protocol/railgun"
@@ -79,8 +79,8 @@
           "format": "usd",
           "key": "tvl",
           "label": "Value in pool",
-          "trend30d": -10.8,
-          "value": 86289264.0
+          "trend30d": -12.1,
+          "value": 85495148.0
         }
       ]
     },
@@ -89,7 +89,7 @@
       "status": "unsourced"
     },
     "tornado-cash": {
-      "fetched": "2026-12-25T10:46:58Z",
+      "fetched": "2026-12-26T10:16:55Z",
       "source": {
         "name": "Ethereum JSON-RPC",
         "url": "https://etherscan.io/accounts/label/tornado-cash"
@@ -100,41 +100,41 @@
           "format": "coin",
           "key": "pools-total",
           "label": "All ETH pools",
-          "trend30d": -35.1,
+          "trend30d": -35.7,
           "unit": "ETH",
-          "value": 198805.6
+          "value": 198683.4
         },
         {
           "format": "coin",
           "key": "pool-0.1",
           "label": "0.1 ETH pool",
-          "trend30d": -0.6,
+          "trend30d": -1.1,
           "unit": "ETH",
-          "value": 654.6
+          "value": 654.4
         },
         {
           "format": "coin",
           "key": "pool-1",
           "label": "1 ETH pool",
-          "trend30d": -6.9,
+          "trend30d": -6.1,
           "unit": "ETH",
-          "value": 3941.0
+          "value": 3989.0
         },
         {
           "format": "coin",
           "key": "pool-10",
           "label": "10 ETH pool",
-          "trend30d": -21.8,
+          "trend30d": -20.0,
           "unit": "ETH",
-          "value": 18110.0
+          "value": 18640.0
         },
         {
           "format": "coin",
           "key": "pool-100",
           "label": "100 ETH pool",
-          "trend30d": -36.7,
+          "trend30d": -37.5,
           "unit": "ETH",
-          "value": 176100.0
+          "value": 175400.0
         }
       ]
     },
@@ -143,7 +143,7 @@
       "status": "unsourced"
     },
     "zcash-shielded": {
-      "fetched": "2026-12-25T10:46:58Z",
+      "fetched": "2026-12-26T10:16:55Z",
       "source": {
         "name": "Zcash node (zcashexplorer.app)",
         "url": "https://mainnet.zcashexplorer.app"
@@ -154,15 +154,15 @@
           "format": "coin",
           "key": "shielded",
           "label": "Shielded ZEC",
-          "trend30d": -0.5,
+          "trend30d": 0.4,
           "unit": "ZEC",
-          "value": 4910733.35
+          "value": 4910977.59
         },
         {
           "format": "pct",
           "key": "shielded-share",
           "label": "Share of supply shielded",
-          "trend30d": -0.8,
+          "trend30d": 0.1,
           "value": 28.69
         }
       ]
